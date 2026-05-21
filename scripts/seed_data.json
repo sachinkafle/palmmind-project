@@ -1,0 +1,37 @@
+{
+  "org1__branchA": [
+    "Organization 1 Branch A (San Francisco Silicon Valley Branch) offers Premium Custom Enterprise Consulting. Pricing models start at a baseline of $5,000/month up to $25,000/month for active co-engineering.",
+    "Branch A's service offering includes dedicated 24/7 technical account managers, SLA response times within 15 minutes, and direct custom API integrations with core CRM systems like Salesforce, HubSpot, and Microsoft Dynamics.",
+    "Branch A offers a 14-day premium evaluation trial period, during which clients receive full technical onboarding and an architectural discovery workshop at zero cost.",
+    "Branch A is physically located at 100 Innovation Way, Suite 400, San Francisco, CA. The managing director is Dr. Alan Vance, available at alan.vance@org1.com.",
+    "All consulting projects under Org 1 Branch A are backed by a SOC 2 Type II security audit compliance certificate and come with a standard 99.95% API service uptime guarantee."
+  ],
+  "org1__branchB": [
+    "Organization 1 Branch B (Austin Texas Tech Hub Branch) offers Self-Service SaaS plans starting at a flat-rate entry fee of $199/month for teams of up to 10 users.",
+    "Branch B SaaS package includes features like drag-and-drop workflow visualizers, automated Slack/Trello reporting integrations, and Google Sheets exports.",
+    "Branch B offers a 10% discount on all subscription levels if billed annually in advance, lowering the effective monthly cost of the Team plan to $179/month.",
+    "Branch B supports self-service onboarding. Documentation, training videos, and live chat widgets are hosted at Austin headquarters domain docs.org1-b. Austin office is at 505 Congress Avenue, Austin, TX.",
+    "Uptime guarantees for Branch B SaaS tools run on secure multi-region AWS cloud clusters offering a 99.9% uptime SLA standard across all global availability zones."
+  ],
+  "realestate__downtown": [
+    "Downtown Real Estate agency offers premium luxury listings in the heart of the metropolitan area, specializing in high-rise penthouses, historical brownstones, and upscale lofts.",
+    "Our listings start from $850,000 up to $12,500,000. We charge a standard seller's agent fee of 2.5% and buyer's representative fee of 2.0% on closed transactions.",
+    "Viewing schedules for downtown luxury properties must be booked at least 24 hours in advance and require a verified bank pre-approval letter for all properties valued above $2,000,000.",
+    "Downtown office address is 10 Pine Avenue, Suite 101, New York, NY. Senior broker is Ms. Evelyn Stone (evelyn@metroprealestate.com).",
+    "We offer virtual walkthroughs and video-consultation appointments for international buyers. Custom digital floor plan blueprints are sent on demand."
+  ],
+  "realestate__suburbs": [
+    "Suburbs Real Estate agency focuses on family-friendly single-family residential homes, spacious townhouses, and suburban school district estates.",
+    "Property pricing in the suburbs collection ranges from $350,000 to $950,000. Typical closing times average 30 to 45 days from initial offer acceptance.",
+    "We host open houses every Saturday and Sunday from 11:00 AM to 4:00 PM. No prior booking is required for general public open houses.",
+    "Suburban office address is 2400 Maple Boulevard, Suite B, Westchester, NY. Branch coordinator is Mr. Marcus Miller (marcus@metroprealestate.com).",
+    "First-time homebuyer assistance consultations, including customized mortgage loan pre-qualification guidance, are provided free of charge on Thursdays."
+  ],
+  "fitness__westside": [
+    "Westside Fitness branch is a high-performance athletic club offering luxury amenities, state-of-the-art Olympic lifting platforms, recovery saunas, and cold plunge pools.",
+    "Westside membership pricing options: Basic Access is $79/month, and the Recovery Elite membership is $149/month (includes unlimited cold plunges and saunas).",
+    "Personal training packages at Westside are priced at $90 per individual 1-hour session, or a discounted package rate of $800 for 10 sessions.",
+    "Westside physical location is 1420 Olympic Boulevard, Westside. Opening hours are 5:00 AM to 11:00 PM daily. General enquiries email is westside@fitnessclub.com.",
+    "Westside offers custom nutritionist meal planning services and biometric body composition analysis scans at the start of every month."
+  ]
+}
