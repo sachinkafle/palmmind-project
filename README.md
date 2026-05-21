@@ -1,6 +1,6 @@
 # Multi-Tenant Conversational Sales Agent
 
-A clean-architecture, production-ready Python backend leveraging **LangGraph** orchestration, **Multi-Tenant Retrieval-Augmented Generation (RAG)** using Pinecone namespaces, conversational lead capturing persisted in **MongoDB**, and **Google Calendar** appointment scheduling with automated **SMTP email confirmations**.
+Palmmind project on: **LangGraph** orchestration, **Multi-Tenant Retrieval-Augmented Generation (RAG)** using Pinecone namespaces, conversational lead capturing persisted in **MongoDB**, and **Google Calendar** appointment scheduling with automated **SMTP email confirmations**.
 
 ---
 
@@ -132,4 +132,4 @@ curl -X 'POST' \
   "message": "Can I schedule an appointment under the name Alice Vance, email alice@gmail.com, for tomorrow at 3pm?"
 }'
 ```
-*(Notice how the AI parses relative dates like "tomorrow at 3pm" automatically relative to the current UTC timestamp!)*
+
